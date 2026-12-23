@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@keyframes popBounce {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  30% { transform: scale(1.18) rotate(-6deg); }
+  60% { transform: scale(0.95) rotate(6deg); }
+}
+
+.animate-character-click {
+  animation: popBounce 0.55s ease-in-out;
+}
